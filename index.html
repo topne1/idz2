@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Гра «П'ятнашки» з мапою України.">
+  <title>П'ятнашки</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>П'ятнашки: мапа України</h1>
+    <p class="lead">Складіть мапу. Клацайте по плитках поруч із порожнім місцем або користуйтеся стрілками.</p>
+
+    <div class="layout">
+      <div id="board" class="board"></div>
+
+      <aside>
+        <p class="moves">Ходи: <strong id="moves">0</strong></p>
+        <button type="button" class="new-game">Перемішати</button>
+        <figure>
+          <img src="ukraine.svg" width="1000" height="670" alt="Зразок: мапа України з областями">
+          <figcaption>Зразок. Контури: <a href="https://www.npmjs.com/package/@svg-maps/ukraine">Olesia Ladanai</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.uk">CC BY 4.0</a>, розфарбовано</figcaption>
+        </figure>
+      </aside>
+    </div>
+  </main>
+
+  <dialog id="result" aria-labelledby="result-title">
+    <h2 id="result-title">Перемога!</h2>
+    <p>Мапу складено. Ходів: <strong id="result-moves"></strong></p>
+    <button type="button" class="new-game">Зіграти ще</button>
+  </dialog>
+</body>
+</html>
